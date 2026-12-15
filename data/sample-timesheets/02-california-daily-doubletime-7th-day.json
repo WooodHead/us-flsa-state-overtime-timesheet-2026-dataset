@@ -1,0 +1,145 @@
+{
+  "fixture_id": "02-california-daily-doubletime-7th-day",
+  "title": "California Daily OT (>8h), Double-Time (>12h), 7th Consecutive Day & Non-Pyramiding",
+  "jurisdiction": "CA",
+  "rule_engine": "CA",
+  "employee_role": "Field Service Technician (Non-Exempt)",
+  "hourly_rate_usd": 30.0,
+  "pay_frequency": "biweekly",
+  "rounding_mode": "exact",
+  "notes": "Week 1 triggers CA daily 1.5x (>8h), daily 2.0x (>12h on Tue), weekly >40h regular cap on Sat, and 7th consecutive workday on Sun (first 8h @ 1.5x, hours 9-10 @ 2.0x). Week 2 triggers 3.0h daily OT on Mon without pyramiding weekly OT.",
+  "expected_summary": {
+    "total_hours": 107.5,
+    "regular_hours": 80.0,
+    "overtime_1_5x_hours": 24.5,
+    "double_time_2_0x_hours": 3.0,
+    "regular_pay_usd": 2400.0,
+    "overtime_pay_usd": 1102.5,
+    "double_time_pay_usd": 180.0,
+    "gross_pay_usd": 3682.5,
+    "federal_flsa_equivalent_gross_usd": 3637.5,
+    "california_premium_above_flsa_usd": 45.0
+  },
+  "shifts": [
+    {
+      "week": 1,
+      "date": "2026-03-02",
+      "day": "Mon",
+      "clock_in": "08:00",
+      "clock_out": "18:00",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 1,
+      "date": "2026-03-03",
+      "day": "Tue",
+      "clock_in": "07:00",
+      "clock_out": "21:00",
+      "unpaid_meal_min": 60,
+      "paid_rest_min": 30,
+      "overnight": false
+    },
+    {
+      "week": 1,
+      "date": "2026-03-04",
+      "day": "Wed",
+      "clock_in": "08:00",
+      "clock_out": "16:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 1,
+      "date": "2026-03-05",
+      "day": "Thu",
+      "clock_in": "08:00",
+      "clock_out": "18:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 1,
+      "date": "2026-03-06",
+      "day": "Fri",
+      "clock_in": "08:00",
+      "clock_out": "16:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 1,
+      "date": "2026-03-07",
+      "day": "Sat",
+      "clock_in": "08:00",
+      "clock_out": "14:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 10,
+      "overnight": false
+    },
+    {
+      "week": 1,
+      "date": "2026-03-08",
+      "day": "Sun",
+      "clock_in": "08:00",
+      "clock_out": "18:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 2,
+      "date": "2026-03-09",
+      "day": "Mon",
+      "clock_in": "08:00",
+      "clock_out": "20:00",
+      "unpaid_meal_min": 60,
+      "paid_rest_min": 30,
+      "overnight": false
+    },
+    {
+      "week": 2,
+      "date": "2026-03-10",
+      "day": "Tue",
+      "clock_in": "08:00",
+      "clock_out": "16:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 2,
+      "date": "2026-03-11",
+      "day": "Wed",
+      "clock_in": "08:00",
+      "clock_out": "16:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 2,
+      "date": "2026-03-12",
+      "day": "Thu",
+      "clock_in": "08:00",
+      "clock_out": "16:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    },
+    {
+      "week": 2,
+      "date": "2026-03-13",
+      "day": "Fri",
+      "clock_in": "08:00",
+      "clock_out": "16:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 20,
+      "overnight": false
+    }
+  ]
+}

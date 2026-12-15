@@ -1,0 +1,114 @@
+{
+  "fixture_id": "03-overnight-warehouse-split-and-rounding",
+  "title": "Overnight Warehouse/Kitchen Shifts Crossing Midnight + 7-Minute Rounding Comparison",
+  "jurisdiction": "IL",
+  "rule_engine": "FLSA",
+  "employee_role": "Overnight Receiving & Prep Specialist (Non-Exempt)",
+  "hourly_rate_usd": 22.0,
+  "pay_frequency": "biweekly",
+  "rounding_mode": "quarter_hour_7min",
+  "notes": "Overnight shifts starting 21:54-22:06 and ending next morning 06:24-08:36. Paid 15-min rest breaks (29 CFR \u00a7 785.18) are NOT deducted; only bona fide 30-min meal breaks (29 CFR \u00a7 785.19) are deducted. Compares exact minute totals vs 29 CFR \u00a7 785.48 7-minute quarter-hour rounding.",
+  "expected_summary": {
+    "exact_total_hours": 74.5,
+    "exact_regular_hours": 72.0,
+    "exact_overtime_1_5x_hours": 2.5,
+    "exact_gross_pay_usd": 1666.5,
+    "rounded_7min_total_hours": 74.75,
+    "rounded_7min_regular_hours": 72.25,
+    "rounded_7min_overtime_1_5x_hours": 2.5,
+    "rounded_7min_gross_pay_usd": 1672.0,
+    "rounding_variance_usd": 5.5
+  },
+  "shifts": [
+    {
+      "week": 1,
+      "date": "2026-03-02",
+      "day": "Mon",
+      "clock_in": "21:54",
+      "clock_out": "06:24",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 1,
+      "date": "2026-03-03",
+      "day": "Tue",
+      "clock_in": "22:06",
+      "clock_out": "06:36",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 1,
+      "date": "2026-03-04",
+      "day": "Wed",
+      "clock_in": "21:57",
+      "clock_out": "06:27",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 1,
+      "date": "2026-03-05",
+      "day": "Thu",
+      "clock_in": "22:04",
+      "clock_out": "06:34",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 1,
+      "date": "2026-03-06",
+      "day": "Fri",
+      "clock_in": "21:55",
+      "clock_out": "08:55",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 2,
+      "date": "2026-03-09",
+      "day": "Mon",
+      "clock_in": "21:52",
+      "clock_out": "06:22",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 2,
+      "date": "2026-03-10",
+      "day": "Tue",
+      "clock_in": "21:55",
+      "clock_out": "06:25",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 2,
+      "date": "2026-03-11",
+      "day": "Wed",
+      "clock_in": "22:03",
+      "clock_out": "06:39",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    },
+    {
+      "week": 2,
+      "date": "2026-03-12",
+      "day": "Thu",
+      "clock_in": "22:06",
+      "clock_out": "06:30",
+      "unpaid_meal_min": 30,
+      "paid_rest_min": 15,
+      "overnight": true
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "dataset": "flsa-rounding-and-meal-breaks-2026",
+  "version": "2026.1",
+  "disclaimer": "Educational reference dataset only. Verify payroll rounding and meal-period compliance with official DOL/state agencies or qualified payroll counsel.",
+  "federal_timekeeping_rules": {
+    "rounding_rule_29cfr785_48": {
+      "citation": "29 CFR \u00a7 785.48(b)",
+      "official_url": "https://www.law.cornell.edu/cfr/text/29/785.48",
+      "permitted_increments_minutes": [
+        5,
+        6,
+        15
+      ],
+      "neutrality_requirement": "Rounding must average out over time so employees are not systematically undercompensated; one-way rounding in the employer's favor violates the FLSA.",
+      "california_caution": "California courts (Donohue v. AMN Services, 2021) prohibit rounding of meal period punches, and California employers face heightened litigation risk on shift rounding when exact electronic timestamps exist.",
+      "seven_minute_midpoint_rule": "Under 15-minute rounding, minutes 1-7 round down to :00, 8-14 round up to :15; 16-22 round down to :15, 23-29 round up to :30; 31-37 round down to :30, 38-44 round up to :45; 46-52 round down to :45, 53-59 round up to next hour."
+    },
+    "short_rest_breaks_29cfr785_18": {
+      "citation": "29 CFR \u00a7 785.18",
+      "official_url": "https://www.law.cornell.edu/cfr/text/29/785.18",
+      "duration_minutes_range": [
+        5,
+        20
+      ],
+      "must_be_paid": true,
+      "summary": "Short rest breaks running from 5 to about 20 minutes promote efficiency and must be counted as paid hours worked."
+    },
+    "bona_fide_meal_periods_29cfr785_19": {
+      "citation": "29 CFR \u00a7 785.19",
+      "official_url": "https://www.law.cornell.edu/cfr/text/29/785.19",
+      "minimum_minutes_typical": 30,
+      "unpaid_allowed_if_duty_free": true,
+      "summary": "Bona fide meal periods (ordinarily 30 minutes or more) are not work time only if the employee is completely relieved from duty. Working through lunch at a desk or reception counter makes the period compensable."
+    },
+    "workweek_non_averaging_29cfr778_104": {
+      "citation": "29 CFR \u00a7 778.104",
+      "official_url": "https://www.law.cornell.edu/cfr/text/29/778.104",
+      "summary": "Each 168-hour fixed workweek stands alone. Averaging 48 hours in Week 1 and 32 hours in Week 2 on a biweekly paycheck to avoid paying 8 hours of overtime violates federal law."
+    }
+  },
+  "quarter_hour_7_minute_rounding_table": [
+    {
+      "exact_minute": 0,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "exact",
+      "minute_delta": 0
+    },
+    {
+      "exact_minute": 1,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "down",
+      "minute_delta": -1
+    },
+    {
+      "exact_minute": 2,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "down",
+      "minute_delta": -2
+    },
+    {
+      "exact_minute": 3,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "down",
+      "minute_delta": -3
+    },
+    {
+      "exact_minute": 4,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "down",
+      "minute_delta": -4
+    },
+    {
+      "exact_minute": 5,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "down",
+      "minute_delta": -5
+    },
+    {
+      "exact_minute": 6,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "down",
+      "minute_delta": -6
+    },
+    {
+      "exact_minute": 7,
+      "rounded_minute": 0,
+      "decimal_hour_increment": 0.0,
+      "direction": "down",
+      "minute_delta": -7
+    },
+    {
+      "exact_minute": 8,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "up",
+      "minute_delta": 7
+    },
+    {
+      "exact_minute": 9,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "up",
+      "minute_delta": 6
+    },
+    {
+      "exact_minute": 10,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "up",
+      "minute_delta": 5
+    },
+    {
+      "exact_minute": 11,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "up",
+      "minute_delta": 4
+    },
+    {
+      "exact_minute": 12,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "up",
+      "minute_delta": 3
+    },
+    {
+      "exact_minute": 13,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "up",
+      "minute_delta": 2
+    },
+    {
+      "exact_minute": 14,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "up",
+      "minute_delta": 1
+    },
+    {
+      "exact_minute": 15,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "exact",
+      "minute_delta": 0
+    },
+    {
+      "exact_minute": 16,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "down",
+      "minute_delta": -1
+    },
+    {
+      "exact_minute": 17,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "down",
+      "minute_delta": -2
+    },
+    {
+      "exact_minute": 18,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "down",
+      "minute_delta": -3
+    },
+    {
+      "exact_minute": 19,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "down",
+      "minute_delta": -4
+    },
+    {
+      "exact_minute": 20,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "down",
+      "minute_delta": -5
+    },
+    {
+      "exact_minute": 21,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "down",
+      "minute_delta": -6
+    },
+    {
+      "exact_minute": 22,
+      "rounded_minute": 15,
+      "decimal_hour_increment": 0.25,
+      "direction": "down",
+      "minute_delta": -7
+    },
+    {
+      "exact_minute": 23,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "up",
+      "minute_delta": 7
+    },
+    {
+      "exact_minute": 24,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "up",
+      "minute_delta": 6
+    },
+    {
+      "exact_minute": 25,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "up",
+      "minute_delta": 5
+    },
+    {
+      "exact_minute": 26,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "up",
+      "minute_delta": 4
+    },
+    {
+      "exact_minute": 27,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "up",
+      "minute_delta": 3
+    },
+    {
+      "exact_minute": 28,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "up",
+      "minute_delta": 2
+    },
+    {
+      "exact_minute": 29,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "up",
+      "minute_delta": 1
+    },
+    {
+      "exact_minute": 30,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "exact",
+      "minute_delta": 0
+    },
+    {
+      "exact_minute": 31,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "down",
+      "minute_delta": -1
+    },
+    {
+      "exact_minute": 32,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "down",
+      "minute_delta": -2
+    },
+    {
+      "exact_minute": 33,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "down",
+      "minute_delta": -3
+    },
+    {
+      "exact_minute": 34,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "down",
+      "minute_delta": -4
+    },
+    {
+      "exact_minute": 35,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "down",
+      "minute_delta": -5
+    },
+    {
+      "exact_minute": 36,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "down",
+      "minute_delta": -6
+    },
+    {
+      "exact_minute": 37,
+      "rounded_minute": 30,
+      "decimal_hour_increment": 0.5,
+      "direction": "down",
+      "minute_delta": -7
+    },
+    {
+      "exact_minute": 38,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "up",
+      "minute_delta": 7
+    },
+    {
+      "exact_minute": 39,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "up",
+      "minute_delta": 6
+    },
+    {
+      "exact_minute": 40,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "up",
+      "minute_delta": 5
+    },
+    {
+      "exact_minute": 41,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "up",
+      "minute_delta": 4
+    },
+    {
+      "exact_minute": 42,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "up",
+      "minute_delta": 3
+    },
+    {
+      "exact_minute": 43,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "up",
+      "minute_delta": 2
+    },
+    {
+      "exact_minute": 44,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "up",
+      "minute_delta": 1
+    },
+    {
+      "exact_minute": 45,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "exact",
+      "minute_delta": 0
+    },
+    {
+      "exact_minute": 46,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "down",
+      "minute_delta": -1
+    },
+    {
+      "exact_minute": 47,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "down",
+      "minute_delta": -2
+    },
+    {
+      "exact_minute": 48,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "down",
+      "minute_delta": -3
+    },
+    {
+      "exact_minute": 49,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "down",
+      "minute_delta": -4
+    },
+    {
+      "exact_minute": 50,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "down",
+      "minute_delta": -5
+    },
+    {
+      "exact_minute": 51,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "down",
+      "minute_delta": -6
+    },
+    {
+      "exact_minute": 52,
+      "rounded_minute": 45,
+      "decimal_hour_increment": 0.75,
+      "direction": "down",
+      "minute_delta": -7
+    },
+    {
+      "exact_minute": 53,
+      "rounded_minute": 60,
+      "decimal_hour_increment": 1.0,
+      "direction": "up",
+      "minute_delta": 7
+    },
+    {
+      "exact_minute": 54,
+      "rounded_minute": 60,
+      "decimal_hour_increment": 1.0,
+      "direction": "up",
+      "minute_delta": 6
+    },
+    {
+      "exact_minute": 55,
+      "rounded_minute": 60,
+      "decimal_hour_increment": 1.0,
+      "direction": "up",
+      "minute_delta": 5
+    },
+    {
+      "exact_minute": 56,
+      "rounded_minute": 60,
+      "decimal_hour_increment": 1.0,
+      "direction": "up",
+      "minute_delta": 4
+    },
+    {
+      "exact_minute": 57,
+      "rounded_minute": 60,
+      "decimal_hour_increment": 1.0,
+      "direction": "up",
+      "minute_delta": 3
+    },
+    {
+      "exact_minute": 58,
+      "rounded_minute": 60,
+      "decimal_hour_increment": 1.0,
+      "direction": "up",
+      "minute_delta": 2
+    },
+    {
+      "exact_minute": 59,
+      "rounded_minute": 60,
+      "decimal_hour_increment": 1.0,
+      "direction": "up",
+      "minute_delta": 1
+    }
+  ],
+  "tenth_hour_6_minute_conversion_table": [
+    {
+      "minute_range": "0-2",
+      "min_start": 0,
+      "min_end": 2,
+      "decimal_hours": 0.0,
+      "equivalent_minutes": 0
+    },
+    {
+      "minute_range": "3-8",
+      "min_start": 3,
+      "min_end": 8,
+      "decimal_hours": 0.1,
+      "equivalent_minutes": 6
+    },
+    {
+      "minute_range": "9-14",
+      "min_start": 9,
+      "min_end": 14,
+      "decimal_hours": 0.2,
+      "equivalent_minutes": 12
+    },
+    {
+      "minute_range": "15-20",
+      "min_start": 15,
+      "min_end": 20,
+      "decimal_hours": 0.3,
+      "equivalent_minutes": 18
+    },
+    {
+      "minute_range": "21-26",
+      "min_start": 21,
+      "min_end": 26,
+      "decimal_hours": 0.4,
+      "equivalent_minutes": 24
+    },
+    {
+      "minute_range": "27-32",
+      "min_start": 27,
+      "min_end": 32,
+      "decimal_hours": 0.5,
+      "equivalent_minutes": 30
+    },
+    {
+      "minute_range": "33-38",
+      "min_start": 33,
+      "min_end": 38,
+      "decimal_hours": 0.6,
+      "equivalent_minutes": 36
+    },
+    {
+      "minute_range": "39-44",
+      "min_start": 39,
+      "min_end": 44,
+      "decimal_hours": 0.7,
+      "equivalent_minutes": 42
+    },
+    {
+      "minute_range": "45-50",
+      "min_start": 45,
+      "min_end": 50,
+      "decimal_hours": 0.8,
+      "equivalent_minutes": 48
+    },
+    {
+      "minute_range": "51-56",
+      "min_start": 51,
+      "min_end": 56,
+      "decimal_hours": 0.9,
+      "equivalent_minutes": 54
+    },
+    {
+      "minute_range": "57-59",
+      "min_start": 57,
+      "min_end": 59,
+      "decimal_hours": 1.0,
+      "equivalent_minutes": 60
+    }
+  ],
+  "jurisdiction_meal_and_rest_break_summary": [
+    {
+      "jurisdiction": "Federal (FLSA)",
+      "state_code": "US",
+      "meal_break_mandated": false,
+      "meal_trigger_hours": null,
+      "meal_min_minutes": 30,
+      "second_meal_trigger_hours": null,
+      "paid_rest_break_mandated": false,
+      "paid_rest_minutes_per_4h": null,
+      "missed_break_statutory_premium": "None federally, but interrupted/short (<30 min) meal periods must be paid as hours worked.",
+      "official_url": "https://www.law.cornell.edu/cfr/text/29/785.19"
+    },
+    {
+      "jurisdiction": "California",
+      "state_code": "CA",
+      "meal_break_mandated": true,
+      "meal_trigger_hours": 5.0,
+      "meal_min_minutes": 30,
+      "second_meal_trigger_hours": 10.0,
+      "paid_rest_break_mandated": true,
+      "paid_rest_minutes_per_4h": 10,
+      "missed_break_statutory_premium": "1 additional hour of pay at regular rate per workday for a non-compliant meal period, plus up to 1 additional hour per workday for a missed rest period (Cal. Lab. Code \u00a7 226.7).",
+      "official_url": "https://www.dir.ca.gov/dlse/faq_mealperiods.htm"
+    },
+    {
+      "jurisdiction": "New York",
+      "state_code": "NY",
+      "meal_break_mandated": true,
+      "meal_trigger_hours": 6.0,
+      "meal_min_minutes": 30,
+      "second_meal_trigger_hours": null,
+      "paid_rest_break_mandated": false,
+      "paid_rest_minutes_per_4h": null,
+      "missed_break_statutory_premium": "30-min noonday meal (60-min in factories) for >6h shifts spanning 11am-2pm; 45-min (60-min factory) for shifts starting 1pm-6am; extra 20-min meal between 5pm-7pm if shift starts before 11am and extends past 7pm.",
+      "official_url": "https://dol.ny.gov/day-rest-and-meal-periods"
+    },
+    {
+      "jurisdiction": "Washington",
+      "state_code": "WA",
+      "meal_break_mandated": true,
+      "meal_trigger_hours": 5.0,
+      "meal_min_minutes": 30,
+      "second_meal_trigger_hours": 10.0,
+      "paid_rest_break_mandated": true,
+      "paid_rest_minutes_per_4h": 10,
+      "missed_break_statutory_premium": "30-min meal between 2nd and 5th hour (extra 30-min meal if working 3+ hours past scheduled shift); paid 10-min rest every 4 hours, never >3 consecutive hours without a rest break.",
+      "official_url": "https://www.lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules"
+    },
+    {
+      "jurisdiction": "Oregon",
+      "state_code": "OR",
+      "meal_break_mandated": true,
+      "meal_trigger_hours": 6.0,
+      "meal_min_minutes": 30,
+      "second_meal_trigger_hours": 14.0,
+      "paid_rest_break_mandated": true,
+      "paid_rest_minutes_per_4h": 10,
+      "missed_break_statutory_premium": "30-min unpaid duty-free meal for shifts of 6+ hours (second meal at 14+ hours); paid 10-min rest period per 4-hour segment (or major fraction thereof).",
+      "official_url": "https://www.oregon.gov/boli/workers/Pages/meals-and-breaks.aspx"
+    },
+    {
+      "jurisdiction": "Colorado",
+      "state_code": "CO",
+      "meal_break_mandated": true,
+      "meal_trigger_hours": 5.0,
+      "meal_min_minutes": 30,
+      "second_meal_trigger_hours": null,
+      "paid_rest_break_mandated": true,
+      "paid_rest_minutes_per_4h": 10,
+      "missed_break_statutory_premium": "30-min duty-free meal for shifts exceeding 5 consecutive hours; paid 10-min rest per 4 hours (missed paid rest break extends workday by 10 min of owed compensation under COMPS Order).",
+      "official_url": "https://www.sos.state.co.us/CCR/Welcome.do"
+    }
+  ]
+}
