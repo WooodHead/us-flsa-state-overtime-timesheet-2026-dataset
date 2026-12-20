@@ -111,3 +111,11 @@ Educational reference dataset only — verify payroll compliance with official U
 14. **New York State Department of Labor — Day of Rest & Meal Periods**: https://dol.ny.gov/day-rest-and-meal-periods
 15. **Washington State Dept. of Labor & Industries — Rest Breaks, Meal Periods & Schedules**: https://www.lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules
 16. **Oregon Bureau of Labor & Industries (BOLI) — Meals and Breaks**: https://www.oregon.gov/boli/workers/Pages/meals-and-breaks.aspx
+
+---
+
+## More Open Datasets & WindSeed All-Access Pro
+
+- **[2026 Verified 500 Paid Micro-SaaS Database](https://windseed.app/niche-database?from=gh-flsa-dataset)** — Live pricing tiers, billing models & backlink signals (25-row free preview + CSV/JSON).
+- **[2026 Verified 300 Paid Chrome Extensions & iOS Apps](https://windseed.app/app-niches-database?from=gh-flsa-dataset)** — Paid extensions & US paid iOS apps with 60 under-4.2★ opportunity gaps.
+- **[WindSeed All-Access Pro ($9 One-Time)](https://windseed.app/pricing?from=gh-flsa-dataset)** — Early-bird lifetime pass unlocking Pro exports across 35+ local web tools and both 2026 CSV databases.
